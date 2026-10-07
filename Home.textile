@@ -7,3 +7,5 @@ DB_NAME=calendario_db
 DB_PORT=3306
 
 PORT=3000
+
+.env
