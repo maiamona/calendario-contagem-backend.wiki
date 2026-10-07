@@ -1,0 +1,9 @@
+Welcome to the calendario-contagem-backend wiki!
+
+DB_HOST=localhost
+DB_USER=root
+DB_PASSWORD=root
+DB_NAME=calendario_db
+DB_PORT=3306
+
+PORT=3000
